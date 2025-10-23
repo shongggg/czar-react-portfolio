@@ -1,0 +1,101 @@
+.education-section {
+  padding: 100px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.education-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 60px;
+}
+
+/* Timeline Container */
+.timeline {
+  position: relative;
+  max-width: 1300px; /* ⬆️ Increased width */
+  margin: 0 auto;
+  padding: 0 40px; /* ⬆️ Added a bit more padding for space */
+}
+
+
+/* Timeline Item */
+.timeline-item {
+  position: relative;
+  width: 55%; /* ⬆️ Slightly wider cards */
+  padding: 20px 50px; /* ⬆️ Extra breathing space */
+}
+
+.timeline-item.left {
+  left: -5%; /* ⬆️ Adjust position to stay centered after widening */
+  text-align: right;
+}
+
+.timeline-item.right {
+  left: 50%;
+  text-align: left;
+}
+
+/* Card Content */
+.timeline-item .content {
+  background-color: #f9f9f9;
+  padding: 30px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.timeline-item .content:hover {
+  transform: translateY(-5px);
+}
+
+.timeline-item h3 {
+  color: #000000;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.timeline-item p {
+  color: #555;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+
+
+/* Fix alignment for both sides */
+.timeline-item.left .content {
+  margin-right: auto;
+}
+
+.timeline-item.right .content {
+  margin-left: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .timeline::after {
+    left: 8px;
+    transform: none;
+  }
+
+  .timeline-item {
+    width: 100%;
+    text-align: left;
+    padding-left: 40px;
+    padding-right: 20px;
+    margin-bottom: 30px;
+  }
+
+  .timeline-item::before {
+    left: 0;
+    transform: none;
+  }
+
+  .timeline-item .content {
+    margin: 0;
+  }
+}

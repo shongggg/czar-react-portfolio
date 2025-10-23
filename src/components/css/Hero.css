@@ -1,0 +1,57 @@
+.hero-section {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #f7f9fc;
+}
+
+.hero-img {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.hero-name {
+  font-size: 2rem;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  color: #333;
+  font-size: 24px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+}
+
+.message-btn {
+  margin-top: 25px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.message-btn:hover {
+  background-color: #a3a3a3;
+}
+
+@media (max-width: 768px) {
+  .hero-img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero-name {
+    font-size: 1.6rem;
+  }
+}

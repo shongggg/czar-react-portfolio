@@ -1,0 +1,17 @@
+.footer {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    font-size: 0.9rem;
+  }
+}
